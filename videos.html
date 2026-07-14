@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videos | CarsPro</title>
+    <!-- Fonts & Icons Frameworks -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/videos.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header>
+        <div class="container navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/WebsiteLogo.png" alt="CarsPro Logo">
+                </a>
+            </div>
+            <nav class="desktop-nav">
+                <ul>
+                    <li>
+                        <a href="new-cars.html">NEW CARS <i class="fa-solid fa-chevron-down nav-caret"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="new-cars.html">New Cars Home</a>
+                            <a href="find-dealer.html">Find Dealer</a>
+                            <a href="cars-by-brands.html">Cars by Brands</a>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="used-cars.html">USED CARS <i class="fa-solid fa-chevron-down nav-caret"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="used-cars.html">Used Cars Home</a>
+                            <a href="ab-sure.html">CarsPro Sure</a>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="reviews-news.html">REVIEWS & NEWS <i class="fa-solid fa-chevron-down nav-caret"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="reviews-news.html">Reviews & News Home</a>
+                            <a href="car-expert-review.html">Expert Reviews</a>
+                            <a href="user-reviews.html">User Reviews</a>
+                            <a href="special-reports.html">Special Reports</a>
+                            <a href="videos.html">Videos</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <div class="right">
+                <div class="search-box">
+                    <input type="text" id="navSearchInput" placeholder="Search cars...">
+                    <button class="material-symbols-outlined" id="navSearchBtn">search</button>
+                    <div class="search-suggestions" id="navSuggestions"></div>
+                </div>
+                <button class="material-symbols-outlined" id="darkModeToggle">dark_mode</button>
+                <button class="material-symbols-outlined" id="locationToggle">location_on</button>
+                <button class="material-symbols-outlined" id="langToggle">translate</button>
+                <button class="material-symbols-outlined" id="loginToggle">person</button>
+                <button class="material-symbols-outlined" id="menuToggle">menu</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-header">
+            <img src="images/WebsiteLogo.png" alt="logo">
+            <button class="material-symbols-outlined" id="closeDrawer">close</button>
+        </div>
+        <div class="drawer-links">
+            <a href="new-cars.html" style="font-weight: 700;">NEW CARS</a>
+            <a href="find-dealer.html" style="padding-left: 20px; font-size: 15px;">- Find Dealer</a>
+            <a href="cars-by-brands.html" style="padding-left: 20px; font-size: 15px;">- Cars by Brands</a>
+            <a href="used-cars.html" style="font-weight: 700;">USED CARS</a>
+            <a href="ab-sure.html" style="padding-left: 20px; font-size: 15px;">- CarsPro Sure</a>
+            <a href="reviews-news.html" style="font-weight: 700;">REVIEWS & NEWS</a>
+            <a href="car-expert-review.html" style="padding-left: 20px; font-size: 15px;">- Expert Reviews</a>
+            <a href="user-reviews.html" style="padding-left: 20px; font-size: 15px;">- User Reviews</a>
+            <a href="special-reports.html" style="padding-left: 20px; font-size: 15px;">- Special Reports</a>
+            <a href="videos.html" style="padding-left: 20px; font-size: 15px;">- Videos</a>
+            <a href="#" id="drawerLocationLink"><span class="material-symbols-outlined">location_on</span> Select City</a>
+            <a href="#" id="drawerLoginLink"><span class="material-symbols-outlined">person</span> Account / Login</a>
+        </div>
+    </div>
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <section class="videos-section">
+        <div class="container">
+            <h1 style="font-size: 28px; font-weight: 700; margin-bottom: 10px; color: var(--text-main); text-align: center;">Car Videos & Walkarounds</h1>
+            <p style="text-align: center; color: var(--text-muted); max-width: 600px; margin: auto; margin-bottom: 40px;">Watch our high-quality test drives, vehicle comparison shootouts, drag races, and detailed walkaround guides.</p>
+            
+            <div class="videos-grid">
+                <div class="video-card">
+                    <div class="video-thumbnail-container"
+                        onclick="playVideo('https://www.youtube.com/embed/EeRhtGKEk3Q?si=3mMO4dBwQxg-Xu1a')">
+                        <img src="https://static-cdn.cars24.com/prod/new-car-cms/Hyundai_Creta_2024_Exterior_8_da06cee07d.jpg?w=557&dpr=3&optimize=low&format=auto&quality=50" alt="Video Thumbnail">
+                        <div class="play-overlay-btn"><i class="fa-solid fa-play"></i></div>
+                        <span class="video-duration">12:45</span>
+                    </div>
+                    <div class="video-info-body">
+                        <h3>2026 Hyundai Creta Facelift Walkaround & Review</h3>
+                        <p>We review every aspect of the new Creta including the ADAS safety suite and performance DCT engine.</p>
+                        <div class="video-views-meta">
+                            <span>156K views &bull; 2 weeks ago</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="video-thumbnail-container"
+                        onclick="playVideo('https://www.youtube.com/embed/TZeLH0KxbKE?si=8msLAjsyWtnYQEWX')">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXrOB6vfk8-fmOIG-qdWYskRTU0vvwRgzA8yQIFuzgjcENQtOR7zpktPk&s=10">
+                        <div class="play-overlay-btn"><i class="fa-solid fa-play"></i></div>
+                        <span class="video-duration">18:20</span>
+                    </div>
+                    <div class="video-info-body">
+                        <h3>Tata Nexon EV vs Tata Punch EV Shootout comparison</h3>
+                        <p>Which micro EV should you buy? We pitch the Nexon EV against the Punch EV in a drag race and range test.</p>
+                        <div class="video-views-meta">
+                            <span>245K views &bull; 1 month ago</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="video-thumbnail-container"
+                        onclick="playVideo('https://www.youtube.com/embed/s_YnRHKuQvQ?si=Oz8bCdc5yTJThskJ')">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5BhU0NF6M9lro1DUSOxe-KUw1mOR1f1Eqe1WBWyBa9wDM2P35C91grRw&s=10" alt="Video Thumbnail">
+                        <div class="play-overlay-btn"><i class="fa-solid fa-play"></i></div>
+                        <span class="video-duration">15:10</span>
+                    </div>
+                    <div class="video-info-body">
+                        <h3>Honda City Hybrid Real-World highway Range Test</h3>
+                        <p>We drive the Honda City hybrid from Mumbai to Pune to test real-world highway fuel economy metrics.</p>
+                        <div class="video-views-meta">
+                            <span>98K views &bull; 3 weeks ago</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="video-thumbnail-container" 
+                        onclick="playVideo('https://www.youtube.com/embed/MECO2HP1xFQ?si=5vHUx1BSxCnySaw7')">
+                        <img src="https://stimg2.cardekho.com/images/carNewsimages/userimages/27062/1619172107060/Real-worldMileagecomparison.jpg" alt="Video Thumbnail">
+                        <div class="play-overlay-btn"><i class="fa-solid fa-play"></i></div>
+                        <span class="video-duration">20:15</span>
+                    </div>
+                    <div class="video-info-body">
+                        <h3>SUV Shootout: Toyota Fortuner vs Ford Endeavour</h3>
+                        <p>Off-road capability comparison test. We examine climbing traction, wheel travel limits, and body roll.</p>
+                        <div class="video-views-meta">
+                            <span>120K views &bull; 10 days ago</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="video-thumbnail-container" 
+                        onclick="playVideo('https://www.youtube.com/embed/bxgENc_wkz4?si=OyfcyrBX3t3T6HHJ')">
+                        <img src="https://images.hindustantimes.com/auto/img/2024/03/07/1600x900/Seal_vs_Ioniq_5_1709817675756_1709817684231.png" alt="Video Thumbnail">
+                        <div class="play-overlay-btn"><i class="fa-solid fa-play"></i></div>
+                        <span class="video-duration">14:50</span>
+                    </div>
+                    <div class="video-info-body">
+                        <h3>EV Speed Battle: BYD Seal vs Hyundai Ioniq 5</h3>
+                        <p>Track test of acceleration response times, braking distance benchmarks, and fast cornering metrics.</p>
+                        <div class="video-views-meta">
+                            <span>310K views &bull; 5 days ago</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="video-thumbnail-container" 
+                        onclick="playVideo('https://www.youtube.com/embed/nDauywysoQU?si=r3o87yOzREADPjuy')">
+                        <img src="https://imgd.aeplcdn.com/370x208/n/cw/ec/100857/left-front-three-quarter0.jpeg?isig=0&wm=1&q=80" alt="Video Thumbnail">
+                        <div class="play-overlay-btn"><i class="fa-solid fa-play"></i></div>
+                        <span class="video-duration">11:35</span>
+                    </div>
+                    <div class="video-info-body">
+                        <h3>Mahindra XUV700 Level 2 ADAS Highway Drive Review</h3>
+                        <p>Practical verification of smart cruise speed controls, active lane centring steering, and pedestrian triggers.</p>
+                        <div class="video-views-meta">
+                            <span>88K views &bull; 1 week ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Simulated Video Playback Modal -->
+    <div class="modal" id="videoPlayModal">
+        <div class="modal-content large" style="background:#000; padding:15px; border-radius:12px;">
+            <div class="modal-header" style="border:none; margin:0; padding-bottom:10px;">
+                <h2 id="modalVideoTitle" style="font-size:18px; font-weight:600; color:#fff;">Playing Video</h2>
+                <span class="close-modal" id="closeVideoPlayModal" style="color:#fff; cursor:pointer;">&times;</span>
+            </div>
+            <div class="modal-body" style="padding:0;">
+                <div class="video-player-container" style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden; background: #000; border-radius: 8px;">
+                    <!-- Real YouTube Player -->
+                    <iframe id="videoIframe" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; display: none;" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    
+                    <!-- Fallback Simulated Overlay -->
+                    <div class="video-sim-overlay" id="videoSimOverlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; background: rgba(0,0,0,0.85); text-align: center; padding: 20px;">
+                        <span class="material-symbols-outlined" style="font-size: 56px; color: var(--primary-color); margin-bottom: 15px;">play_circle</span>
+                        <h4 id="simVideoLabel" style="font-size: 18px; font-weight: 600; margin-bottom: 8px;">Connecting Video Stream...</h4>
+                        <p style="color: #aaa; font-size: 14px;">Simulated Live Walkaround & HD Audio System Enabled</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- City Selection Modal -->
+    <div class="modal" id="cityModal"><div class="modal-content"><div class="modal-header"><h2>Select Your City</h2><span class="close-modal" id="closeCityModal">&times;</span></div><div class="modal-body"><div class="search-city-input"><input type="text" id="citySearchInput" placeholder="Search city..."><span class="material-symbols-outlined">search</span></div><div class="popular-cities"><div class="cities-grid"><div class="city-item" data-city="Mumbai"><p>Mumbai</p></div><div class="city-item" data-city="Delhi"><p>Delhi</p></div><div class="city-item" data-city="Bangalore"><p>Bangalore</p></div><div class="city-item" data-city="Hyderabad"><p>Hyderabad</p></div></div></div></div></div></div>
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal"><div class="modal-content auth-modal"><div class="modal-header"><div class="auth-tabs"><button class="auth-tab-btn active" id="tabLoginBtn">Login</button><button class="auth-tab-btn" id="tabRegisterBtn">Sign Up</button></div><span class="close-modal" id="closeLoginModal">&times;</span></div><div class="modal-body"><form id="loginForm" class="auth-form active"><div class="form-group"><label>Email or Phone</label><input type="text" id="loginUserEmail" required placeholder="User Address"></div><div class="form-group"><label>Password</label><input type="password" id="loginPass" required placeholder="Password Key"></div><button type="submit" class="btn auth-btn">Login</button></form><form id="registerForm" class="auth-form"><div class="form-group"><label>Full Name</label><input type="text" id="regName" required></div><button type="submit" class="btn auth-btn">Create Account</button></form><p class="auth-status" id="authStatus"></p></div></div></div>
+    <!-- Car Details Modal -->
+    <div class="modal" id="carDetailsModal"><div class="modal-content large"><div class="modal-header"><h2 id="modalCarName">Car Details</h2><span class="close-modal" id="closeDetailsModal">&times;</span></div><div class="modal-body spec-modal-layout"><div class="spec-left"><img id="modalCarImage" src="" alt="Spec Graphic"><div class="price-rating-info"><h3 id="modalCarPrice">&#8377; 0.00 Lakh</h3><div class="rating-badge" id="modalCarRating">4.5/5</div></div></div><div class="spec-right"><div class="spec-tabs"><button class="spec-tab-btn active" data-tab="overview">Overview</button><button class="spec-tab-btn" data-tab="specs">Specs</button><button class="spec-tab-btn" data-tab="booking">Book Test Drive</button></div><div class="spec-tab-content active" id="tab-overview"><p id="modalCarDesc">Loading descriptive details...</p><ul class="overview-highlights" id="modalCarHighlights"></ul></div><div class="spec-tab-content" id="tab-specs"><table class="specs-table" id="modalSpecsTable"></table></div><div class="spec-tab-content" id="tab-booking"><form id="bookingForm" class="booking-form"><div class="form-group"><label>Full Name</label><input type="text" id="bookingName" required></div><div class="form-group"><label>Phone Number</label><input type="tel" id="bookingPhone" required pattern="[0-9]{10}"></div><div class="form-group"><label>Email Address</label><input type="email" id="bookingEmail" required></div><button type="submit" class="btn">Request Booking</button><p class="form-status" id="bookingStatus"></p></form></div></div></div></div></div>
+
+    <footer>
+        <div class="container footer-container">
+            <!-- Company -->
+            <div class="footer-column">
+                <h3>CarsPro</h3>
+                <p>Your trusted destination for finding, comparing and buying cars in India.</p>
+            </div>
+            <!-- Quick Links -->
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="new-cars.html">New Cars</a></li>
+                    <li><a href="used-cars.html">Used Cars</a></li>
+                    <li><a href="new-cars.html?category=electric">Electric Cars</a></li>
+                    <li><a href="index.html#upcoming">Upcoming Cars</a></li>
+                </ul>
+            </div>
+            <!-- Brands -->
+            <div class="footer-column">
+                <h3>Top Brands</h3>
+                <ul>
+                    <li><a href="used-cars.html?brand=Maruti">Maruti Suzuki</a></li>
+                    <li><a href="used-cars.html?brand=Hyundai">Hyundai</a></li>
+                    <li><a href="used-cars.html?brand=Tata">Tata</a></li>
+                    <li><a href="used-cars.html?brand=Mahindra">Mahindra</a></li>
+                </ul>
+            </div>
+            <!-- Contact -->
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <p>Email : info@carspro.com</p>
+                <p>Phone : +91 9876543210</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 CarsPro | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <div id="videoPopup" class="video-popup">
+
+        <div class="video-popup-content">
+
+            <span class="close-video">&times;</span>
+
+            <iframe
+                id="youtubePlayer"
+                src=""
+                frameborder="0"
+                allow="autoplay; encrypted-media"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+    </div>
+
+    <!-- Scripting Infrastructure Engines Dependencies -->
+    <script src="js/car-data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/city.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/drawer.js"></script>
+    <script src="js/car-details.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/translate.js"></script>
+    <script src="js/videos.js"></script>
+
+    <!-- Simulated playback overlay bindings -->
+    <script>
+        const videoModal = document.getElementById("videoPlayModal");
+        const titleSpan = document.getElementById("modalVideoTitle");
+        const labelH4 = document.getElementById("simVideoLabel");
+        const closeBtn = document.getElementById("closeVideoPlayModal");
+
+        function playMockVideo(title) {
+            if (titleSpan) titleSpan.innerText = `Streaming: ${title}`;
+            if (labelH4) labelH4.innerText = `Playing: ${title}`;
+            if (videoModal) videoModal.classList.add("active");
+        }
+
+        if (closeBtn) {
+            closeBtn.addEventListener("click", () => {
+                if (videoModal) videoModal.classList.remove("active");
+            });
+        }
+
+        window.addEventListener("click", (e) => {
+            if (e.target === videoModal) {
+                if (videoModal) videoModal.classList.remove("active");
+            }
+        });
+
+    </script>
+
+</body>
+</html>
+
+
+
+

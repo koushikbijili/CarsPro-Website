@@ -1,0 +1,111 @@
+/* css/ab-sure.css */
+
+.sure-hero {
+    text-align: center;
+    padding: 80px 0;
+    background: #000000;
+    color: #ffffff;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.sure-hero h1 {
+    font-size: 42px;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.sure-hero p {
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.7);
+    max-width: 700px;
+    margin: auto;
+}
+
+.sure-features {
+    padding: 60px 0;
+    background: var(--bg-color);
+}
+
+.sure-features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.sure-feature-card {
+    background: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 35px;
+    text-align: center;
+    transition: var(--transition);
+}
+
+.sure-feature-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-color);
+    box-shadow: var(--shadow-md);
+}
+
+.sure-feature-card span {
+    font-size: 48px;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.sure-feature-card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-main);
+    margin-bottom: 12px;
+}
+
+.sure-feature-card p {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.sure-checklist-section {
+    padding: 60px 0;
+    background: var(--surface-color);
+    border-top: 1px solid var(--border-color);
+}
+
+.sure-checklist-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.sure-checklist-col h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+}
+
+.sure-checklist-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    color: var(--text-main);
+    margin-bottom: 15px;
+}
+
+.sure-checklist-item i {
+    color: var(--primary-color);
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+    .sure-features-grid, .sure-checklist-grid {
+        grid-template-columns: 1fr;
+    }
+}

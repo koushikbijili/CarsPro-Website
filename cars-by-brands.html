@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cars by Brands | CarsPro</title>
+    <!-- Fonts & Icons Frameworks -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/cars-by-brands.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header>
+        <div class="container navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/WebsiteLogo.png" alt="CarsPro Logo">
+                </a>
+            </div>
+            <nav class="desktop-nav">
+                <ul>
+                    <li>
+                        <a href="new-cars.html">NEW CARS <i class="fa-solid fa-chevron-down nav-caret"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="new-cars.html">New Cars Home</a>
+                            <a href="find-dealer.html">Find Dealer</a>
+                            <a href="cars-by-brands.html">Cars by Brands</a>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="used-cars.html">USED CARS <i class="fa-solid fa-chevron-down nav-caret"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="used-cars.html">Used Cars Home</a>
+                            <a href="ab-sure.html">CarsPro Sure</a>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="reviews-news.html">REVIEWS & NEWS <i class="fa-solid fa-chevron-down nav-caret"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="reviews-news.html">Reviews & News Home</a>
+                            <a href="car-expert-review.html">Expert Reviews</a>
+                            <a href="user-reviews.html">User Reviews</a>
+                            <a href="special-reports.html">Special Reports</a>
+                            <a href="videos.html">Videos</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <div class="right">
+                <div class="search-box">
+                    <input type="text" id="navSearchInput" placeholder="Search cars...">
+                    <button class="material-symbols-outlined" id="navSearchBtn">search</button>
+                    <div class="search-suggestions" id="navSuggestions"></div>
+                </div>
+                <button class="material-symbols-outlined" id="darkModeToggle">dark_mode</button>
+                <button class="material-symbols-outlined" id="locationToggle">location_on</button>
+                <button class="material-symbols-outlined" id="langToggle">translate</button>
+                <button class="material-symbols-outlined" id="loginToggle">person</button>
+                <button class="material-symbols-outlined" id="menuToggle">menu</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-header">
+            <img src="images/WebsiteLogo.png" alt="logo">
+            <button class="material-symbols-outlined" id="closeDrawer">close</button>
+        </div>
+        <div class="drawer-links">
+            <a href="new-cars.html" style="font-weight: 700;">NEW CARS</a>
+            <a href="find-dealer.html" style="padding-left: 20px; font-size: 15px;">- Find Dealer</a>
+            <a href="cars-by-brands.html" style="padding-left: 20px; font-size: 15px;">- Cars by Brands</a>
+            <a href="used-cars.html" style="font-weight: 700;">USED CARS</a>
+            <a href="ab-sure.html" style="padding-left: 20px; font-size: 15px;">- CarsPro Sure</a>
+            <a href="reviews-news.html" style="font-weight: 700;">REVIEWS & NEWS</a>
+            <a href="car-expert-review.html" style="padding-left: 20px; font-size: 15px;">- Expert Reviews</a>
+            <a href="user-reviews.html" style="padding-left: 20px; font-size: 15px;">- User Reviews</a>
+            <a href="special-reports.html" style="padding-left: 20px; font-size: 15px;">- Special Reports</a>
+            <a href="videos.html" style="padding-left: 20px; font-size: 15px;">- Videos</a>
+            <a href="#" id="drawerLocationLink"><span class="material-symbols-outlined">location_on</span> Select City</a>
+            <a href="#" id="drawerLoginLink"><span class="material-symbols-outlined">person</span> Account / Login</a>
+        </div>
+    </div>
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <section class="brand-section">
+        <div class="container">
+            <h1 class="brand-showcase-title">Explore Cars by Brand</h1>
+            <p class="brand-showcase-desc">Select a brand below to view available new showroom models or certified pre-owned options in your city.</p>
+            
+            <div class="brand-card-grid">
+                <a href="used-cars.html?brand=Maruti" class="brand-card-item">
+                    <img src="images/brands/maruti-logo.jpg" alt="Maruti">
+                    <h3>Maruti Suzuki</h3>
+                    <span>View Inventory</span>
+                </a>
+                <a href="used-cars.html?brand=Hyundai" class="brand-card-item">
+                    <img src="images/brands/hyundai-logo.jpg" alt="Hyundai">
+                    <h3>Hyundai</h3>
+                    <span>View Inventory</span>
+                </a>
+                <a href="used-cars.html?brand=Tata" class="brand-card-item">
+                    <img src="images/brands/tata-logo.jpg" alt="Tata">
+                    <h3>Tata Motors</h3>
+                    <span>View Inventory</span>
+                </a>
+                <a href="used-cars.html?brand=Honda" class="brand-card-item">
+                    <img src="images/brands/honda-logo.png" alt="Honda">
+                    <h3>Honda</h3>
+                    <span>View Inventory</span>
+                </a>
+                <a href="used-cars.html?brand=Mahindra" class="brand-card-item">
+                    <img src="images/brands/Mahindra-logo.avif" alt="Mahindra">
+                    <h3>Mahindra</h3>
+                    <span>View Inventory</span>
+                </a>
+                <a href="used-cars.html?brand=Toyota" class="brand-card-item">
+                    <img src="images/brands/toyota-logo.png" alt="Toyota">
+                    <h3>Toyota</h3>
+                    <span>View Inventory</span>
+                </a>
+                <a href="used-cars.html?brand=Kia" class="brand-card-item">
+                    <img src="images/brands/Kia-logo.webp" alt="Kia">
+                    <h3>Kia</h3>
+                    <span>View Inventory</span>
+                </a>
+                <a href="used-cars.html?brand=BMW" class="brand-card-item">
+                    <img src="images/brands/BMW-Logo.webp" alt="BMW">
+                    <h3>BMW</h3>
+                    <span>View Inventory</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Quiz recommendation tool section -->
+    <section class="quiz-section">
+        <div class="container">
+            <div class="quiz-container" id="recommendationQuizBox">
+                <h2>Find Your Perfect Match</h2>
+                <p>Take our quick 3-step recommendation quiz to discover which vehicle matches your lifestyle and budget.</p>
+                
+                <!-- Step 1: Budget -->
+                <div class="quiz-step active" id="quizStep1">
+                    <h3>Step 1: What is your maximum budget?</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-option-btn" data-val="10">Under &#8377; 10 Lakh</button>
+                        <button class="quiz-option-btn" data-val="20">Under &#8377; 20 Lakh</button>
+                        <button class="quiz-option-btn" data-val="60">&#8377; 20 Lakh - &#8377; 60 Lakh</button>
+                    </div>
+                    <div class="quiz-navigation">
+                        <span></span>
+                        <button class="btn" onclick="nextQuizStep(2)" disabled id="quizNextBtn1">Next Step <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Step 2: Body Style -->
+                <div class="quiz-step" id="quizStep2">
+                    <h3>Step 2: Which body style do you prefer?</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-option-btn" data-val="SUV">SUV (Spacious & Rugged)</button>
+                        <button class="quiz-option-btn" data-val="Sedan">Sedan (Sleek & Comfortable)</button>
+                        <button class="quiz-option-btn" data-val="EV">Electric Hatchback/Coupe</button>
+                    </div>
+                    <div class="quiz-navigation">
+                        <button class="btn-clear" onclick="prevQuizStep(1)"><i class="fa-solid fa-arrow-left"></i> Back</button>
+                        <button class="btn" onclick="nextQuizStep(3)" disabled id="quizNextBtn2">Next Step <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Step 3: Primary Use -->
+                <div class="quiz-step" id="quizStep3">
+                    <h3>Step 3: What is the primary use of the vehicle?</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-option-btn" data-val="City">Daily City Commute</button>
+                        <button class="quiz-option-btn" data-val="Family">Family Roadtrips</button>
+                        <button class="quiz-option-btn" data-val="Adventure">High Performance/Off-Road</button>
+                    </div>
+                    <div class="quiz-navigation">
+                        <button class="btn-clear" onclick="prevQuizStep(2)"><i class="fa-solid fa-arrow-left"></i> Back</button>
+                        <button class="btn" onclick="showQuizResults()" disabled id="quizSubmitBtn">Get Recommendation <i class="fa-solid fa-circle-check"></i></button>
+                    </div>
+                </div>
+
+                <!-- Results Output Panel -->
+                <div class="quiz-step" id="quizResults">
+                    <h3>We Found Your Perfect Match!</h3>
+                    <p>Based on your choices, here is the recommended vehicle for you:</p>
+                    <div class="quiz-results-grid" id="quizResultsContainer">
+                        <!-- Loaded dynamically -->
+                    </div>
+                    <button class="btn" style="margin-top: 30px;" onclick="resetQuiz()">Take Quiz Again <i class="fa-solid fa-arrow-rotate-left"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- City Selection Modal -->
+    <div class="modal" id="cityModal"><div class="modal-content"><div class="modal-header"><h2>Select Your City</h2><span class="close-modal" id="closeCityModal">&times;</span></div><div class="modal-body"><div class="search-city-input"><input type="text" id="citySearchInput" placeholder="Search city..."><span class="material-symbols-outlined">search</span></div><div class="popular-cities"><div class="cities-grid"><div class="city-item" data-city="Mumbai"><p>Mumbai</p></div><div class="city-item" data-city="Delhi"><p>Delhi</p></div><div class="city-item" data-city="Bangalore"><p>Bangalore</p></div><div class="city-item" data-city="Hyderabad"><p>Hyderabad</p></div></div></div></div></div></div>
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal"><div class="modal-content auth-modal"><div class="modal-header"><div class="auth-tabs"><button class="auth-tab-btn active" id="tabLoginBtn">Login</button><button class="auth-tab-btn" id="tabRegisterBtn">Sign Up</button></div><span class="close-modal" id="closeLoginModal">&times;</span></div><div class="modal-body"><form id="loginForm" class="auth-form active"><div class="form-group"><label>Email or Phone</label><input type="text" id="loginUserEmail" required placeholder="User Address"></div><div class="form-group"><label>Password</label><input type="password" id="loginPass" required placeholder="Password Key"></div><button type="submit" class="btn auth-btn">Login</button></form><form id="registerForm" class="auth-form"><div class="form-group"><label>Full Name</label><input type="text" id="regName" required></div><button type="submit" class="btn auth-btn">Create Account</button></form><p class="auth-status" id="authStatus"></p></div></div></div>
+    <!-- Car Details Modal -->
+    <div class="modal" id="carDetailsModal"><div class="modal-content large"><div class="modal-header"><h2 id="modalCarName">Car Details</h2><span class="close-modal" id="closeDetailsModal">&times;</span></div><div class="modal-body spec-modal-layout"><div class="spec-left"><img id="modalCarImage" src="" alt="Spec Graphic"><div class="price-rating-info"><h3 id="modalCarPrice">&#8377; 0.00 Lakh</h3><div class="rating-badge" id="modalCarRating">4.5/5</div></div></div><div class="spec-right"><div class="spec-tabs"><button class="spec-tab-btn active" data-tab="overview">Overview</button><button class="spec-tab-btn" data-tab="specs">Specs</button><button class="spec-tab-btn" data-tab="booking">Book Test Drive</button></div><div class="spec-tab-content active" id="tab-overview"><p id="modalCarDesc">Loading descriptive details...</p><ul class="overview-highlights" id="modalCarHighlights"></ul></div><div class="spec-tab-content" id="tab-specs"><table class="specs-table" id="modalSpecsTable"></table></div><div class="spec-tab-content" id="tab-booking"><form id="bookingForm" class="booking-form"><div class="form-group"><label>Full Name</label><input type="text" id="bookingName" required></div><div class="form-group"><label>Phone Number</label><input type="tel" id="bookingPhone" required pattern="[0-9]{10}"></div><div class="form-group"><label>Email Address</label><input type="email" id="bookingEmail" required></div><button type="submit" class="btn">Request Booking</button><p class="form-status" id="bookingStatus"></p></form></div></div></div></div></div>
+
+    <footer>
+        <div class="container footer-container">
+            <!-- Company -->
+            <div class="footer-column">
+                <h3>CarsPro</h3>
+                <p>Your trusted destination for finding, comparing and buying cars in India.</p>
+            </div>
+            <!-- Quick Links -->
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="new-cars.html">New Cars</a></li>
+                    <li><a href="used-cars.html">Used Cars</a></li>
+                    <li><a href="new-cars.html?category=electric">Electric Cars</a></li>
+                    <li><a href="index.html#upcoming">Upcoming Cars</a></li>
+                </ul>
+            </div>
+            <!-- Brands -->
+            <div class="footer-column">
+                <h3>Top Brands</h3>
+                <ul>
+                    <li><a href="used-cars.html?brand=Maruti">Maruti Suzuki</a></li>
+                    <li><a href="used-cars.html?brand=Hyundai">Hyundai</a></li>
+                    <li><a href="used-cars.html?brand=Tata">Tata</a></li>
+                    <li><a href="used-cars.html?brand=Mahindra">Mahindra</a></li>
+                </ul>
+            </div>
+            <!-- Contact -->
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <p>Email : info@carspro.com</p>
+                <p>Phone : +91 9876543210</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 CarsPro | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <!-- Scripting Infrastructure Engines Dependencies -->
+    <script src="js/car-data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/city.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/drawer.js"></script>
+    <script src="js/car-details.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/translate.js"></script>
+
+    <!-- Quiz logic -->
+    <script>
+        let selectedAnswers = {
+            budget: null,
+            style: null,
+            use: null
+        };
+
+        // Step buttons listener binds
+        document.querySelectorAll('#quizStep1 .quiz-option-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('#quizStep1 .quiz-option-btn').forEach(b => b.classList.remove('selected'));
+                btn.classList.add('selected');
+                selectedAnswers.budget = parseFloat(btn.getAttribute('data-val'));
+                document.getElementById('quizNextBtn1').removeAttribute('disabled');
+            });
+        });
+
+        document.querySelectorAll('#quizStep2 .quiz-option-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('#quizStep2 .quiz-option-btn').forEach(b => b.classList.remove('selected'));
+                btn.classList.add('selected');
+                selectedAnswers.style = btn.getAttribute('data-val');
+                document.getElementById('quizNextBtn2').removeAttribute('disabled');
+            });
+        });
+
+        document.querySelectorAll('#quizStep3 .quiz-option-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('#quizStep3 .quiz-option-btn').forEach(b => b.classList.remove('selected'));
+                btn.classList.add('selected');
+                selectedAnswers.use = btn.getAttribute('data-val');
+                document.getElementById('quizSubmitBtn').removeAttribute('disabled');
+            });
+        });
+
+        function nextQuizStep(step) {
+            document.querySelectorAll('.quiz-step').forEach(s => s.classList.remove('active'));
+            document.getElementById(`quizStep${step}`).classList.add('active');
+        }
+
+        function prevQuizStep(step) {
+            document.querySelectorAll('.quiz-step').forEach(s => s.classList.remove('active'));
+            document.getElementById(`quizStep${step}`).classList.add('active');
+        }
+
+        function showQuizResults() {
+            document.querySelectorAll('.quiz-step').forEach(s => s.classList.remove('active'));
+            document.getElementById('quizResults').classList.add('active');
+            
+            // Generate result card match based on selection
+            let matchCar = null;
+            if (selectedAnswers.style === 'EV') {
+                matchCar = window.CAR_DATA['tata-punch-ev'];
+            } else if (selectedAnswers.budget <= 10) {
+                matchCar = window.CAR_DATA['tata-nexon'];
+            } else if (selectedAnswers.style === 'Sedan') {
+                matchCar = window.CAR_DATA['honda-city'];
+            } else {
+                matchCar = window.CAR_DATA['hyundai-creta'];
+            }
+
+            if (!matchCar) matchCar = window.CAR_DATA['hyundai-creta'];
+
+            const container = document.getElementById('quizResultsContainer');
+            container.innerHTML = `
+                <div style="background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); border-radius:12px; overflow:hidden;">
+                    <img src="${matchCar.img}" alt="${matchCar.name}" style="width:100%; height:200px; object-fit:cover;">
+                </div>
+                <div style="display:flex; flex-direction:column; justify-content:center;">
+                    <h4 style="font-size:22px; font-weight:700; color:var(--primary-color); margin-bottom:5px;">${matchCar.name}</h4>
+                    <p style="font-size:18px; font-weight:600; color:#fff; margin-bottom:10px;">Price: ${matchCar.price}</p>
+                    <p style="font-size:14px; color:rgba(255,255,255,0.7); line-height:1.6; margin-bottom:20px;">${matchCar.desc}</p>
+                    <button class="btn" onclick="openSpecsModal('${matchCar.id}')" style="width:fit-content;">View Specifications <i class="fa-solid fa-circle-info"></i></button>
+                </div>
+            `;
+        }
+
+        function resetQuiz() {
+            selectedAnswers = { budget: null, style: null, use: null };
+            document.querySelectorAll('.quiz-option-btn').forEach(b => b.classList.remove('selected'));
+            document.getElementById('quizNextBtn1').setAttribute('disabled', 'true');
+            document.getElementById('quizNextBtn2').setAttribute('disabled', 'true');
+            document.getElementById('quizSubmitBtn').setAttribute('disabled', 'true');
+            nextQuizStep(1);
+        }
+    </script>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Reviews | CarsPro</title>
+    <!-- Fonts & Icons Frameworks -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/user-reviews.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header>
+        <div class="container navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/WebsiteLogo.png" alt="CarsPro Logo">
+                </a>
+            </div>
+            <nav class="desktop-nav">
+                <ul>
+                    <li>
+                        <a href="new-cars.html">NEW CARS <i class="fa-solid fa-chevron-down nav-caret"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="new-cars.html">New Cars Home</a>
+                            <a href="find-dealer.html">Find Dealer</a>
+                            <a href="cars-by-brands.html">Cars by Brands</a>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="used-cars.html">USED CARS <i class="fa-solid fa-chevron-down nav-caret"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="used-cars.html">Used Cars Home</a>
+                            <a href="ab-sure.html">CarsPro Sure</a>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="reviews-news.html">REVIEWS & NEWS <i class="fa-solid fa-chevron-down nav-caret"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="reviews-news.html">Reviews & News Home</a>
+                            <a href="car-expert-review.html">Expert Reviews</a>
+                            <a href="user-reviews.html">User Reviews</a>
+                            <a href="special-reports.html">Special Reports</a>
+                            <a href="videos.html">Videos</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <div class="right">
+                <div class="search-box">
+                    <input type="text" id="navSearchInput" placeholder="Search cars...">
+                    <button class="material-symbols-outlined" id="navSearchBtn">search</button>
+                    <div class="search-suggestions" id="navSuggestions"></div>
+                </div>
+                <button class="material-symbols-outlined" id="darkModeToggle">dark_mode</button>
+                <button class="material-symbols-outlined" id="locationToggle">location_on</button>
+                <button class="material-symbols-outlined" id="langToggle">translate</button>
+                <button class="material-symbols-outlined" id="loginToggle">person</button>
+                <button class="material-symbols-outlined" id="menuToggle">menu</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-header">
+            <img src="images/WebsiteLogo.png" alt="logo">
+            <button class="material-symbols-outlined" id="closeDrawer">close</button>
+        </div>
+        <div class="drawer-links">
+            <a href="new-cars.html" style="font-weight: 700;">NEW CARS</a>
+            <a href="find-dealer.html" style="padding-left: 20px; font-size: 15px;">- Find Dealer</a>
+            <a href="cars-by-brands.html" style="padding-left: 20px; font-size: 15px;">- Cars by Brands</a>
+            <a href="used-cars.html" style="font-weight: 700;">USED CARS</a>
+            <a href="ab-sure.html" style="padding-left: 20px; font-size: 15px;">- CarsPro Sure</a>
+            <a href="reviews-news.html" style="font-weight: 700;">REVIEWS & NEWS</a>
+            <a href="car-expert-review.html" style="padding-left: 20px; font-size: 15px;">- Expert Reviews</a>
+            <a href="user-reviews.html" style="padding-left: 20px; font-size: 15px;">- User Reviews</a>
+            <a href="special-reports.html" style="padding-left: 20px; font-size: 15px;">- Special Reports</a>
+            <a href="videos.html" style="padding-left: 20px; font-size: 15px;">- Videos</a>
+            <a href="#" id="drawerLocationLink"><span class="material-symbols-outlined">location_on</span> Select City</a>
+            <a href="#" id="drawerLoginLink"><span class="material-symbols-outlined">person</span> Account / Login</a>
+        </div>
+    </div>
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <section class="user-reviews-section">
+        <div class="container user-reviews-layout">
+            
+            <!-- Left Column: User Reviews Feed -->
+            <div class="reviews-list-container">
+                <h1 style="font-size: 28px; font-weight: 700; margin-bottom: 25px; color: var(--text-main);">Owner & User Reviews</h1>
+                
+                <div class="user-review-card">
+                    <div class="user-review-header">
+                        <div class="user-info-meta">
+                            <h4>Rohan Sharma</h4>
+                            <span>Verified Owner of Hyundai Creta Â· July 2026</span>
+                        </div>
+                        <div class="user-rating-badge">
+                            <span class="material-symbols-outlined" style="font-size: 16px;">star</span> 4.5/5
+                        </div>
+                    </div>
+                    <h3>Excellent Comfort and Premium Interior Setup</h3>
+                    <p>I have been driving the Hyundai Creta DCT SX(O) for the last 6 months. The level 2 ADAS operations are extremely stable on highways, and the panoramic sunroof makes the cabin feel incredibly spacious.</p>
+                    <div class="review-pros-cons">
+                        <div class="pros-box">
+                            <h5>Pros</h5>
+                            <p>Smooth DCT transmission, excellent highway ride stability, high-tech instrument cluster.</p>
+                        </div>
+                        <div class="cons-box">
+                            <h5>Cons</h5>
+                            <p>City fuel economy could be slightly better, DCT heats up in bumper-to-bumper city traffic.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="user-review-card">
+                    <div class="user-review-header">
+                        <div class="user-info-meta">
+                            <h4>Ananya Sen</h4>
+                            <span>Verified Owner of Tata Nexon EV Â· July 2026</span>
+                        </div>
+                        <div class="user-rating-badge">
+                            <span class="material-symbols-outlined" style="font-size: 16px;">star</span> 4.8/5
+                        </div>
+                    </div>
+                    <h3>Prinstine city commute with zero fuel costs!</h3>
+                    <p>Switched from petrol to the Nexon EV Empress trim. The range easily hits 320km in real-world city traffic, and the instant torque is extremely satisfying for overtaking. Highly recommend the switch to EV!</p>
+                    <div class="review-pros-cons">
+                        <div class="pros-box">
+                            <h5>Pros</h5>
+                            <p>Zero engine vibrations, extremely cheap running cost, robust build quality feels premium.</p>
+                        </div>
+                        <div class="cons-box">
+                            <h5>Cons</h5>
+                            <p>Public fast chargers waiting time during rush hours, infotainment screen boot delays.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Write a Review Form Card -->
+            <div class="write-review-card">
+                <h3>Submit Your Review</h3>
+                <form id="userReviewForm">
+                    <label style="display: block; font-size: 12px; font-weight: 600; margin-bottom: 6px; color: var(--text-muted); text-transform: uppercase;">Full Name</label>
+                    <input type="text" id="revName" required placeholder="Enter your name">
+
+                    <label style="display: block; font-size: 12px; font-weight: 600; margin-bottom: 6px; color: var(--text-muted); text-transform: uppercase;">Car Model Owned</label>
+                    <select id="revModel" required>
+                        <option value="Hyundai Creta">Hyundai Creta</option>
+                        <option value="Tata Nexon">Tata Nexon</option>
+                        <option value="Honda City">Honda City</option>
+                        <option value="Kia Seltos">Kia Seltos</option>
+                        <option value="Maruti Swift">Maruti Swift</option>
+                        <option value="Maruti Brezza">Maruti Brezza</option>
+                        <option value="Mahindra XUV700">Mahindra XUV700</option>
+                        <option value="Toyota Fortuner">Toyota Fortuner</option>
+                        <option value="BMW 3 Series">BMW 3 Series</option>
+                        <option value="Audi A4">Audi A4</option>
+                    </select>
+
+                    <label style="display: block; font-size: 12px; font-weight: 600; margin-bottom: 6px; color: var(--text-muted); text-transform: uppercase;">Rating Scale</label>
+                    <select id="revRating" required>
+                        <option value="5">&#9733;&#9733;&#9733;&#9733;&#9733; (Excellent)</option>
+                        <option value="4">&#9733;&#9733;&#9733;&#9733; (Good)</option>
+                        <option value="3">&#9733;&#9733;&#9733; (Average)</option>
+                        <option value="2">&#9733;&#9733; (Poor)</option>
+                    </select>
+
+                    <label style="display: block; font-size: 12px; font-weight: 600; margin-bottom: 6px; color: var(--text-muted); text-transform: uppercase;">Review Comments</label>
+                    <textarea id="revComments" rows="4" required placeholder="Describe your driving experiences..."></textarea>
+
+                    <button type="submit" class="btn" style="width: 100%;">Post Review <i class="fa-solid fa-paper-plane" style="margin-left: 8px;"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- City Selection Modal -->
+    <div class="modal" id="cityModal"><div class="modal-content"><div class="modal-header"><h2>Select Your City</h2><span class="close-modal" id="closeCityModal">&times;</span></div><div class="modal-body"><div class="search-city-input"><input type="text" id="citySearchInput" placeholder="Search city..."><span class="material-symbols-outlined">search</span></div><div class="popular-cities"><div class="cities-grid"><div class="city-item" data-city="Mumbai"><p>Mumbai</p></div><div class="city-item" data-city="Delhi"><p>Delhi</p></div><div class="city-item" data-city="Bangalore"><p>Bangalore</p></div><div class="city-item" data-city="Hyderabad"><p>Hyderabad</p></div></div></div></div></div></div>
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal"><div class="modal-content auth-modal"><div class="modal-header"><div class="auth-tabs"><button class="auth-tab-btn active" id="tabLoginBtn">Login</button><button class="auth-tab-btn" id="tabRegisterBtn">Sign Up</button></div><span class="close-modal" id="closeLoginModal">&times;</span></div><div class="modal-body"><form id="loginForm" class="auth-form active"><div class="form-group"><label>Email or Phone</label><input type="text" id="loginUserEmail" required placeholder="User Address"></div><div class="form-group"><label>Password</label><input type="password" id="loginPass" required placeholder="Password Key"></div><button type="submit" class="btn auth-btn">Login</button></form><form id="registerForm" class="auth-form"><div class="form-group"><label>Full Name</label><input type="text" id="regName" required></div><button type="submit" class="btn auth-btn">Create Account</button></form><p class="auth-status" id="authStatus"></p></div></div></div>
+    <!-- Car Details Modal -->
+    <div class="modal" id="carDetailsModal"><div class="modal-content large"><div class="modal-header"><h2 id="modalCarName">Car Details</h2><span class="close-modal" id="closeDetailsModal">&times;</span></div><div class="modal-body spec-modal-layout"><div class="spec-left"><img id="modalCarImage" src="" alt="Spec Graphic"><div class="price-rating-info"><h3 id="modalCarPrice">&#8377; 0.00 Lakh</h3><div class="rating-badge" id="modalCarRating">4.5/5</div></div></div><div class="spec-right"><div class="spec-tabs"><button class="spec-tab-btn active" data-tab="overview">Overview</button><button class="spec-tab-btn" data-tab="specs">Specs</button><button class="spec-tab-btn" data-tab="booking">Book Test Drive</button></div><div class="spec-tab-content active" id="tab-overview"><p id="modalCarDesc">Loading descriptive details...</p><ul class="overview-highlights" id="modalCarHighlights"></ul></div><div class="spec-tab-content" id="tab-specs"><table class="specs-table" id="modalSpecsTable"></table></div><div class="spec-tab-content" id="tab-booking"><form id="bookingForm" class="booking-form"><div class="form-group"><label>Full Name</label><input type="text" id="bookingName" required></div><div class="form-group"><label>Phone Number</label><input type="tel" id="bookingPhone" required pattern="[0-9]{10}"></div><div class="form-group"><label>Email Address</label><input type="email" id="bookingEmail" required></div><button type="submit" class="btn">Request Booking</button><p class="form-status" id="bookingStatus"></p></form></div></div></div></div></div>
+
+    <footer>
+        <div class="container footer-container">
+            <!-- Company -->
+            <div class="footer-column">
+                <h3>CarsPro</h3>
+                <p>Your trusted destination for finding, comparing and buying cars in India.</p>
+            </div>
+            <!-- Quick Links -->
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="new-cars.html">New Cars</a></li>
+                    <li><a href="used-cars.html">Used Cars</a></li>
+                    <li><a href="new-cars.html?category=electric">Electric Cars</a></li>
+                    <li><a href="index.html#upcoming">Upcoming Cars</a></li>
+                </ul>
+            </div>
+            <!-- Brands -->
+            <div class="footer-column">
+                <h3>Top Brands</h3>
+                <ul>
+                    <li><a href="used-cars.html?brand=Maruti">Maruti Suzuki</a></li>
+                    <li><a href="used-cars.html?brand=Hyundai">Hyundai</a></li>
+                    <li><a href="used-cars.html?brand=Tata">Tata</a></li>
+                    <li><a href="used-cars.html?brand=Mahindra">Mahindra</a></li>
+                </ul>
+            </div>
+            <!-- Contact -->
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <p>Email : info@carspro.com</p>
+                <p>Phone : +91 9876543210</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 CarsPro | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <!-- Scripting Infrastructure Engines Dependencies -->
+    <script src="js/car-data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/city.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/drawer.js"></script>
+    <script src="js/car-details.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/translate.js"></script>
+
+    <!-- User Review post submission logic -->
+    <script>
+        const form = document.getElementById("userReviewForm");
+        const listContainer = document.querySelector(".reviews-list-container");
+
+        form.addEventListener("submit", (e) => {
+            e.preventDefault();
+
+            const name = document.getElementById("revName").value;
+            const model = document.getElementById("revModel").value;
+            const rating = document.getElementById("revRating").value;
+            const comments = document.getElementById("revComments").value;
+
+            // Build new review card DOM block
+            const card = document.createElement("div");
+            card.className = "user-review-card";
+            card.style.animation = "slideUp 0.4s ease-out";
+            card.innerHTML = `
+                <div class="user-review-header">
+                    <div class="user-info-meta">
+                        <h4>${name}</h4>
+                        <span>Owner of ${model} Â· Just Now</span>
+                    </div>
+                    <div class="user-rating-badge">
+                        <span class="material-symbols-outlined" style="font-size:16px;">star</span> ${rating}.0/5
+                    </div>
+                </div>
+                <h3>Owner Driving Review Summary</h3>
+                <p>${comments}</p>
+                <div class="review-pros-cons">
+                    <div class="pros-box">
+                        <h5>Pros</h5>
+                        <p>Comfort and engine smoothness checked.</p>
+                    </div>
+                    <div class="cons-box">
+                        <h5>Cons</h5>
+                        <p>No major drawbacks reported.</p>
+                    </div>
+                </div>
+            `;
+
+            // Insert immediately at the top of the feed after the header
+            listContainer.insertBefore(card, listContainer.children[1]);
+
+            // Reset form
+            form.reset();
+            alert("Thank you! Your verified owner review has been published.");
+        });
+    </script>
+</body>
+</html>
+
+
+
+

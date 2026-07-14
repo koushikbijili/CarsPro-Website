@@ -1,0 +1,181 @@
+/* Responsive CSS for CarWale Clone */
+
+/* Laptop and Small Desktop Viewports */
+@media (max-width: 1024px) {
+    .car-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+    
+    .search-card {
+        width: 80%;
+    }
+    
+    .news-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+}
+
+/* Tablet Viewports */
+@media (max-width: 768px) {
+    header {
+        height: 70px;
+    }
+    
+    .navbar {
+        height: 70px;
+    }
+    
+    .desktop-nav {
+        display: none;
+    }
+    
+    #menuToggle {
+        display: block;
+    }
+    
+    .search-box {
+        display: none; /* Hide top search bar on tablets/phones to clean up header */
+    }
+    
+    .search-card {
+        width: 90%;
+        margin-top: -60px;
+        padding: 20px;
+    }
+    
+    .search-card h1 {
+        font-size: 28px;
+    }
+    
+    .search-city {
+        font-size: 16px;
+    }
+    
+    .tabs button {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+    
+    .hero img {
+        height: 400px;
+        border-radius: var(--radius-lg);
+    }
+    
+    .car-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+    
+    .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+    
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+        padding: 40px 0;
+    }
+    
+    .spec-modal-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .spec-left img {
+        height: 200px;
+    }
+    
+    .cities-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    /* Bottom Compare Bar adjustments */
+    .compare-bar {
+        height: auto;
+        padding: 15px 0;
+    }
+    
+    .compare-bar-content {
+        flex-direction: column;
+        gap: 15px;
+        align-items: stretch;
+    }
+    
+    .compare-cars-list {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .compare-actions {
+        justify-content: center;
+    }
+}
+
+/* Mobile Phone Viewports */
+@media (max-width: 480px) {
+    .logo img {
+        width: 130px;
+    }
+    
+    .hero img {
+        height: 280px;
+    }
+    
+    .search-card {
+        margin-top: -30px;
+        padding: 15px;
+        border-radius: var(--radius-md);
+    }
+    
+    .search-card h1 {
+        font-size: 22px;
+    }
+    
+    .tabs {
+        margin: 20px 0;
+    }
+    
+    .tabs button {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+    
+    .input-box {
+        padding: 10px 15px;
+    }
+    
+    .input-box input {
+        font-size: 15px;
+    }
+    
+    .car-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .cities-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .compare-table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    
+    .compare-table th img {
+        width: 80px;
+        height: 50px;
+    }
+}

@@ -1,0 +1,241 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head>     
+    <meta charset="UTF-8">     
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">     
+    <title>Reviews & News | CarsPro</title>     
+    <!-- Fonts & Icons References -->     
+    <link rel="preconnect" href="https://fonts.googleapis.com">     
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>     
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">     
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />     
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">     
+    
+    <link rel="stylesheet" href="css/variables.css">     
+    <link rel="stylesheet" href="css/common.css">     
+    <link rel="stylesheet" href="css/reviews-news.css">     
+    <link rel="stylesheet" href="css/responsive.css"> 
+</head> 
+<body>     
+    <header>
+        <div class="container navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/WebsiteLogo.png" alt="CarsPro Logo">
+                </a>
+            </div>
+            <nav class="desktop-nav">
+                <ul>
+                    <li>
+                        <a href="new-cars.html">NEW CARS <i class="fa-solid fa-chevron-down nav-caret"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="new-cars.html">New Cars Home</a>
+                            <a href="find-dealer.html">Find Dealer</a>
+                            <a href="cars-by-brands.html">Cars by Brands</a>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="used-cars.html">USED CARS <i class="fa-solid fa-chevron-down nav-caret"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="used-cars.html">Used Cars Home</a>
+                            <a href="ab-sure.html">CarsPro Sure</a>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="reviews-news.html" class="active">REVIEWS & NEWS <i class="fa-solid fa-chevron-down nav-caret"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="reviews-news.html">Reviews & News Home</a>
+                            <a href="car-expert-review.html">Expert Reviews</a>
+                            <a href="user-reviews.html">User Reviews</a>
+                            <a href="special-reports.html">Special Reports</a>
+                            <a href="videos.html">Videos</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+            <div class="right">
+                <div class="search-box">
+                    <input type="text" id="navSearchInput" placeholder="Search news or reviews...">
+                    <button class="material-symbols-outlined" id="navSearchBtn">search</button>
+                    <div class="search-suggestions" id="navSuggestions"></div>
+                </div>
+                <button class="material-symbols-outlined" id="darkModeToggle">dark_mode</button>
+                <button class="material-symbols-outlined" id="locationToggle">location_on</button>
+                <button class="material-symbols-outlined" id="langToggle">translate</button>
+                <button class="material-symbols-outlined" id="loginToggle">person</button>
+                <button class="material-symbols-outlined" id="menuToggle">menu</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-header">
+            <img src="images/WebsiteLogo.png" alt="logo">
+            <button class="material-symbols-outlined" id="closeDrawer">close</button>
+        </div>
+        <div class="drawer-links">
+            <a href="new-cars.html" style="font-weight: 700;">NEW CARS</a>
+            <a href="find-dealer.html" style="padding-left: 20px; font-size: 15px;">- Find Dealer</a>
+            <a href="cars-by-brands.html" style="padding-left: 20px; font-size: 15px;">- Cars by Brands</a>
+            <a href="used-cars.html" style="font-weight: 700;">USED CARS</a>
+            <a href="ab-sure.html" style="padding-left: 20px; font-size: 15px;">- CarsPro Sure</a>
+            <a href="reviews-news.html" style="font-weight: 700;">REVIEWS & NEWS</a>
+            <a href="car-expert-review.html" style="padding-left: 20px; font-size: 15px;">- Expert Reviews</a>
+            <a href="user-reviews.html" style="padding-left: 20px; font-size: 15px;">- User Reviews</a>
+            <a href="special-reports.html" style="padding-left: 20px; font-size: 15px;">- Special Reports</a>
+            <a href="videos.html" style="padding-left: 20px; font-size: 15px;">- Videos</a>
+            <a href="#" id="drawerLocationLink"><span class="material-symbols-outlined">location_on</span> Select City</a>
+            <a href="#" id="drawerLoginLink"><span class="material-symbols-outlined">person</span> Account / Login</a>
+        </div>
+    </div>
+    <div class="drawer-overlay" id="drawerOverlay"></div>      
+
+    <!-- Featured Headline Hero Banner -->
+    <section class="news-hero-showcase">
+        <div class="container">
+            <div class="hero-news-grid">
+                <div class="main-featured-story">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4870gcbZLST0VOts-KB2jK1O-KwVXXbQq_ZX6gcnN2bm-c_yQg-dElWw&s=10" alt="Featured News">
+                    <div class="story-overlay">
+                        <span class="news-badge-tag">Trending News</span>
+                        <h1>2026 Hyundai Creta Facelift Crosses 1 Lakh Bookings Milestone in India</h1>
+                        <p>Hyundai's mid-SUV continues to dominate the sales matrix with advanced Level 2 ADAS trims demanding the highest waiting periods.</p>
+                        <span class="meta-date"><i class="fa-regular fa-clock"></i> July 2026 Â· 5 min read</span>
+                    </div>
+                </div>
+                <div class="side-stories-stack">
+                    <div class="mini-story-card">
+                        <img src="https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Nexon-EV/11024/1753945907283/rear-left-view-121.jpg" alt="Side Story">
+                        <div class="mini-story-content">
+                            <span class="tag-alert">EV Update</span>
+                            <h3>Tata Nexon EV Prices Slashed; Long Range Variants Get More Affordable</h3>
+                        </div>
+                    </div>
+                    <div class="mini-story-card">
+                        <img src="https://asset.autocarindia.com/static/editor/images/20260318_075934_3c751f2a.jpeg" alt="Side Story">
+                        <div class="mini-story-content">
+                            <span class="tag-alert">Safety Check</span>
+                            <h3>Bharat NCAP Crash Tests: 3 More Indian SUVs Secure Perfect 5-Star Ratings</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Tab Layout Grid -->
+    <main class="magazine-layout-area">
+        <div class="container magazine-grid-container">
+            
+            <!-- Left Side Column: Breaking News & Launch Trackers -->
+            <section class="news-feed-column">
+                <h2 class="sub-magazine-title">Latest Automotive News</h2>
+                <div class="news-stream-container" id="newsStreamContainer">
+                    <!-- Loaded dynamically via js/reviews-news.js -->
+                </div>
+            </section>
+
+            <!-- Right Side Column: Expert Review Road Tests Scorecards -->
+            <aside class="reviews-feed-column">
+                <h2 class="sub-magazine-title">Expert Track Road Tests</h2>
+                <div class="reviews-stream-container" id="reviewsStreamContainer">
+                    <!-- Loaded dynamically via js/reviews-news.js -->
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- Global Base Structure Modals Integration -->
+    <div class="modal" id="cityModal"><div class="modal-content"><div class="modal-header"><h2>Select Your City</h2><span class="close-modal" id="closeCityModal">&times;</span></div><div class="modal-body"><div class="search-city-input"><input type="text" id="citySearchInput" placeholder="Search city..."><span class="material-symbols-outlined">search</span></div><div class="popular-cities"><div class="cities-grid"><div class="city-item" data-city="Mumbai"><p>Mumbai</p></div><div class="city-item" data-city="Delhi"><p>Delhi</p></div><div class="city-item" data-city="Bangalore"><p>Bangalore</p></div><div class="city-item" data-city="Hyderabad"><p>Hyderabad</p></div></div></div></div></div></div>
+    <div class="modal" id="loginModal"><div class="modal-content auth-modal"><div class="modal-header"><div class="auth-tabs"><button class="auth-tab-btn active" id="tabLoginBtn">Login</button><button class="auth-tab-btn" id="tabRegisterBtn">Sign Up</button></div><span class="close-modal" id="closeLoginModal">&times;</span></div><div class="modal-body"><form id="loginForm" class="auth-form active"><div class="form-group"><label>Email or Phone</label><input type="text" id="loginUserEmail" required placeholder="User Address"></div><div class="form-group"><label>Password</label><input type="password" id="loginPass" required placeholder="Password Key"></div><button type="submit" class="btn auth-btn">Login</button></form><form id="registerForm" class="auth-form"><div class="form-group"><label>Full Name</label><input type="text" id="regName" required></div><button type="submit" class="btn auth-btn">Create Account</button></form><p class="auth-status" id="authStatus"></p></div></div></div>
+    <div class="modal" id="carDetailsModal"><div class="modal-content large"><div class="modal-header"><h2 id="modalCarName">Car Details</h2><span class="close-modal" id="closeDetailsModal">&times;</span></div><div class="modal-body spec-modal-layout"><div class="spec-left"><img id="modalCarImage" src="" alt="Spec Graphic"><div class="price-rating-info"><h3 id="modalCarPrice">&#8377; 0.00 Lakh</h3><div class="rating-badge" id="modalCarRating">4.5/5</div></div></div><div class="spec-right"><div class="spec-tabs"><button class="spec-tab-btn active" data-tab="overview">Overview</button><button class="spec-tab-btn" data-tab="specs">Specs</button><button class="spec-tab-btn" data-tab="booking">Book Test Drive</button></div><div class="spec-tab-content active" id="tab-overview"><p id="modalCarDesc">Loading descriptive details...</p><ul class="overview-highlights" id="modalCarHighlights"></ul></div><div class="spec-tab-content" id="tab-specs"><table class="specs-table" id="modalSpecsTable"></table></div><div class="spec-tab-content" id="tab-booking"><form id="bookingForm" class="booking-form"><div class="form-group"><label>Full Name</label><input type="text" id="bookingName" required></div><div class="form-group"><label>Phone Number</label><input type="tel" id="bookingPhone" required pattern="[0-9]{10}"></div><div class="form-group"><label>Email Address</label><input type="email" id="bookingEmail" required></div><button type="submit" class="btn">Request Booking</button><p class="form-status" id="bookingStatus"></p></form></div></div></div></div></div>
+
+    <!-- Expanded News Reader Modal Cover Framework -->
+    <div class="modal" id="newsDetailsModal">
+        <div class="modal-content large" style="max-width: 750px; border-radius: 12px; padding: 0; overflow: hidden;">
+            <div class="modal-header" style="padding: 20px; border-bottom: 1px solid var(--border-color); background: var(--bg-secondary); display: flex; justify-content: space-between; align-items: center;">
+                <h2 id="modalNewsTitle" style="font-size: 18px; font-weight: 600; color: var(--text-primary); padding-right: 20px; line-height: 1.3;">News Details</h2>
+                <span class="close-modal" id="closeNewsModal" style="cursor: pointer; font-size: 26px; color: var(--text-secondary);">&times;</span>
+            </div>
+            <div class="modal-body" style="padding: 0; max-height: 75vh; overflow-y: auto;">
+                <div id="modalNewsImgContainer" style="width: 100%; height: 280px; overflow: hidden; background: #000;">
+                    <img id="modalNewsImg" src="" alt="Headline Graphic" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.9;">
+                </div>
+                <div style="padding: 25px; box-sizing: border-box;">
+                    <div style="display: flex; gap: 15px; font-size: 12px; color: var(--text-secondary); margin-bottom: 15px; border-bottom: 1px dashed var(--border-color); padding-bottom: 10px;">
+                        <span><i class="fa-solid fa-user-pen" style="color: var(--primary-color);"></i> By CarsPro Editorial Team</span>
+                        <span><i class="fa-solid fa-calendar-day"></i> Verified July 2026</span>
+                        <span><i class="fa-solid fa-eye"></i> 12.4K Views</span>
+                    </div>
+                    <!-- Core Body Segment -->
+                    <div id="modalNewsFullBody" style="font-size: 14px; color: var(--text-primary); line-height: 1.7; text-align: left;">
+                        <!-- Injected programmatically by reviews-news.js -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container footer-container">
+            <!-- Company -->
+            <div class="footer-column">
+                <h3>CarsPro</h3>
+                <p>Your trusted destination for finding, comparing and buying cars in India.</p>
+            </div>
+            <!-- Quick Links -->
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="new-cars.html">New Cars</a></li>
+                    <li><a href="used-cars.html">Used Cars</a></li>
+                    <li><a href="new-cars.html?category=electric">Electric Cars</a></li>
+                    <li><a href="index.html#upcoming">Upcoming Cars</a></li>
+                </ul>
+            </div>
+            <!-- Brands -->
+            <div class="footer-column">
+                <h3>Top Brands</h3>
+                <ul>
+                    <li><a href="used-cars.html?brand=Maruti">Maruti Suzuki</a></li>
+                    <li><a href="used-cars.html?brand=Hyundai">Hyundai</a></li>
+                    <li><a href="used-cars.html?brand=Tata">Tata</a></li>
+                    <li><a href="used-cars.html?brand=Mahindra">Mahindra</a></li>
+                </ul>
+            </div>
+            <!-- Contact -->
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <p>Email : info@carspro.com</p>
+                <p>Phone : +91 9876543210</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 CarsPro | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <!-- Scripting Infrastructure Engines Dependencies -->
+    <script src="js/car-data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/city.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/drawer.js"></script>
+    <script src="js/car-details.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/translate.js"></script>
+    <script src="js/reviews-news.js"></script>
+</body> 
+</html>
+
+
+
