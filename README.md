@@ -196,7 +196,6 @@ No open-source license has been assigned to this project at the moment.
 
 **Koushik Bijili**
 
-GitHub:
-[https://github.com/koushikbijili](https://github.com/koushikbijili)
+GitHub: https://github.com/koushikbijili
 
-````
+---
